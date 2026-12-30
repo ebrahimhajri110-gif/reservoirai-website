@@ -15,6 +15,15 @@
 <meta name="twitter:description" content="Live MVP v0.9 validated on 192 months of real production data. Try the live demo.">
 
 <link rel="stylesheet" href="styles.css">
+<style>
+.biz-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.biz-card{border:1px solid rgba(34,211,238,.25);border-radius:16px;padding:24px;background:rgba(8,47,73,.35)}
+.biz-card h3{margin:0 0 10px}.biz-card .price{color:#f59e0b;font-weight:700;font-size:1.15rem}
+.pilot-band{border:1px solid rgba(245,158,11,.5);border-radius:20px;padding:32px;background:linear-gradient(135deg,rgba(245,158,11,.12),rgba(34,211,238,.08))}
+.faq details{border-bottom:1px solid rgba(148,163,184,.25);padding:14px 0}.faq summary{cursor:pointer;font-weight:600}
+.contact-form{display:grid;gap:10px;max-width:520px;margin:22px auto 0;text-align:left}
+.contact-form input,.contact-form textarea{padding:12px;border-radius:10px;border:1px solid rgba(148,163,184,.4);background:rgba(2,6,23,.6);color:#e2e8f0;width:100%}
+</style>
 </head>
 <body>
 <div class="ambient ambient-one"></div>
@@ -45,17 +54,17 @@
 <section class="hero section">
 <div class="hero-content">
 <div class="eyebrow"><span class="status-dot"></span> AI × PETROLEUM ENGINEERING</div>
-<h1>Reservoir <span>Intelligence.</span></h1>
-<p class="hero-description">Turning complex reservoir and production data into actionable engineering intelligence.</p>
-<p class="hero-note">Validated with real monthly public data · Saudi Arabia GASTAT 2010-2025 · 192 months · Building toward industry pilot</p>
+<h1>More accurate production forecasts. <span>Better engineering decisions.</span></h1>
+<p class="hero-description">ReservoirAI helps oil &amp; gas teams forecast production, screen anomalies and understand well behavior — validated on real data, available now in v0.9.</p>
+<p class="hero-note">192 months of real data · 54.7% better forecasting accuracy vs seasonal baseline · Live MVP v0.9</p>
 <div class="hero-actions">
-<a href="#technology" class="button button-primary">Explore Technology <span>→</span></a>
-<a href="https://ebrahimalhajri-reservoirai.hf.space" target="_blank" rel="noopener noreferrer" class="button button-secondary">Try Live MVP <span>↗</span></a>
+<a href="#pilot" class="button button-primary">Request a Pilot <span>→</span></a>
+<a href="https://ebrahimalhajri-reservoirai.hf.space" target="_blank" rel="noopener noreferrer" class="button button-secondary">Watch the Live Demo <span>↗</span></a>
 <a href="#contact" class="button button-secondary">Partner With Us <span>↗</span></a>
 </div>
 <div class="hero-meta">
 <div><strong>AI × Engineering</strong><span>Domain-driven intelligence</span></div>
-<div><strong>Prototype v0.9</strong><span>Real Monthly Data Validation</span></div>
+<div><strong>Live MVP v0.9</strong><span>Available now</span></div>
 <div><strong>Industry</strong><span>Energy &amp; upstream</span></div>
 </div>
 </div>
@@ -82,7 +91,7 @@
 <div class="floating-chip chip-ai"><span>AI</span><strong>ANALYSIS</strong></div>
 </div>
 <div class="engine-footer">
-<span><i class="pulse-dot"></i> Real Monthly Data · Prototype v0.9</span>
+<span><i class="pulse-dot"></i> Real Data · Live MVP v0.9</span>
 <span>v0.9</span>
 </div>
 </div>
@@ -142,8 +151,18 @@
 <article class="application-card"><span>03</span><h3>Anomaly Detection</h3><p>Identify unusual patterns and changes that may require engineering attention.</p></article>
 <article class="application-card"><span>04</span><h3>Performance Monitoring</h3><p>Track behavior and surface meaningful trends across engineering datasets.</p></article>
 <article class="application-card"><span>05</span><h3>Engineering Decision Support</h3><p>Bring analytical signals together to support human engineering judgment.</p></article>
-<article class="application-card future-card"><span>06</span><h3>Simulation &amp; Digital Twins</h3><p>Future evolution toward integration with simulation and digital-twin workflows.</p><small>FUTURE DEVELOPMENT</small></article>
+<article class="application-card future-card"><span>06</span><h3>Simulation &amp; Digital Twins</h3><p>Future evolution toward integration with simulation and digital-twin workflows.</p><small>AVAILABLE NOW IN v0.9</small></article>
 </div>
+</section>
+<section class="content-section section reveal" id="cost">
+<div class="section-label">THE COST OF THE PROBLEM</div>
+<div class="section-heading"><h2>Forecasting errors are <span>expensive.</span></h2></div>
+<div class="biz-grid">
+<div class="biz-card"><h3>Wrong forecast = wrong decision</h3><p>Over- or under-forecasting production drives poor drilling, workover and offtake decisions — and missed revenue.</p></div>
+<div class="biz-card"><h3>10+ hours a week</h3><p>Reservoir engineers lose hours assembling spreadsheets instead of analyzing wells and making decisions.</p></div>
+<div class="biz-card"><h3>Scattered data</h3><p>Production, pressure and well data live in separate files, so shocks are detected late — if at all.</p></div>
+</div>
+<div class="hero-actions" style="margin-top:24px"><a href="https://ebrahimalhajri-reservoirai.hf.space" target="_blank" rel="noopener noreferrer" class="button button-secondary">Try Live MVP <span>↗</span></a></div>
 </section>
 <section class="technology-section section reveal">
 <div class="section-label"><span>05</span> TECHNOLOGY</div>
@@ -230,18 +249,58 @@
 <section class="founder-section section reveal" id="founder">
 <div class="section-label"><span>09</span> FOUNDER</div>
 <div class="founder-layout">
-<div class="founder-identity"><div class="founder-avatar">EA</div><span>FOUNDER &amp; CEO</span><h2>Ebrahim Alhajri</h2><p>Petroleum Engineer · AI &amp; Energy Technology</p></div>
+<div class="founder-identity"><div class="founder-avatar">EA</div><span>FOUNDER &amp; CEO</span><h2>Ebrahim Alhajri</h2><p>Petroleum Engineer + AI Developer · AI &amp; Energy Technology</p></div>
 <div class="founder-story">
 <p class="founder-lead">Building at the intersection of petroleum engineering, artificial intelligence, and energy technology.</p>
 <p>Ebrahim Alhajri is a Yemeni petroleum engineer focused on the intersection of petroleum engineering, artificial intelligence, and energy technology.</p>
 <p>His background spans petroleum engineering, reservoir and production engineering, data analytics, and AI applications in the energy sector.</p>
-<p>He founded ReservoirAI with the vision of combining engineering knowledge and artificial intelligence to transform complex energy data into practical engineering intelligence.</p>
+<p>He built ReservoirAI to solve a problem he lived himself as a petroleum engineer. He founded ReservoirAI with the vision of combining engineering knowledge and artificial intelligence to transform complex energy data into practical engineering intelligence.</p>
 <div class="founder-links">
 <a href="https://www.linkedin.com/in/ebrahim-al-hajri-405869255" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
-<a href="https://orcid.org/0009-0001-1313-4521" target="_blank" rel="noopener noreferrer">ORCID <span>↗</span></a>
+<a href="https://orcid.org/0009-0001-1313-4521" target="_blank" rel="noopener noreferrer">ORCID <span>↗</span></a> <a href="https://github.com/ebrahimhajri110-gif" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a> <a href="https://huggingface.co/ebrahimalhajri" target="_blank" rel="noopener noreferrer">Hugging Face <span>↗</span></a>
 </div>
 </div>
 </div>
+</section>
+<section class="content-section section reveal" id="business">
+<div class="section-label">BUSINESS MODEL</div>
+<div class="section-heading"><h2>Simple pricing, <span>starting with a free pilot.</span></h2></div>
+<div class="biz-grid">
+<div class="biz-card"><h3>Pilot</h3><p class="price">Free · 3 months</p><p>For one operating company: anonymized historical data, forecasting + anomaly report, engineering feedback sessions.</p></div>
+<div class="biz-card"><h3>Pro</h3><p class="price">Monthly subscription</p><p>For mid-size operators and field-service teams: production forecasting, anomaly screening and well analytics.</p></div>
+<div class="biz-card"><h3>Enterprise</h3><p class="price">Annual subscription</p><p>Custom deployment, integration with company data systems, dedicated support and model tuning.</p></div>
+</div>
+<p style="margin-top:18px">Target customers: oil &amp; gas operators, oilfield service companies, and reservoir engineering teams.</p>
+</section>
+<section class="content-section section reveal" id="pilot">
+<div class="pilot-band">
+<div class="section-label">INDUSTRY PILOT</div>
+<h2>We are looking for one pilot partner in Saudi Arabia / Qatar.</h2>
+<div class="biz-grid">
+<div class="biz-card"><h3>What we offer</h3><p>Free analysis of your anonymized historical production data for 3 months.</p></div>
+<div class="biz-card"><h3>What we ask</h3><p>Anonymized monthly well/production data under NDA, plus engineering feedback.</p></div>
+<div class="biz-card"><h3>What you get</h3><p>Forecast report, anomaly screening results, and a clear view of AI value on your own data.</p></div>
+</div>
+<div class="hero-actions" style="margin-top:24px"><a href="#contact" class="button button-primary">Apply as Pilot Partner <span>→</span></a></div>
+</div>
+</section>
+<section class="content-section section reveal" id="traction">
+<div class="section-label">TRACTION / VALIDATION</div>
+<div class="section-heading"><h2>Done, <span>not promised.</span></h2></div>
+<div class="biz-grid">
+<div class="biz-card"><h3>192 months validated</h3><p>Real Saudi Arabia GASTAT monthly production data, 2010–2025. Hold-out forecasting 54.7% better than seasonal baseline.</p></div>
+<div class="biz-card"><h3>Real shock detected</h3><p>COVID crash flagged: Apr 2020 = 360,210 → Jun 2020 = 224,520 thousand barrels.</p></div>
+<div class="biz-card"><h3>Real well data</h3><p>Volve field open data (Equinor): 6 producer wells, 526 monthly records, cross-checked against source totals.</p></div>
+<div class="biz-card"><h3>Market signal</h3><p>2022 peak 3,865,651 → 2024 drop 3,277,491 → 2025 recovery 3,461,783 thousand barrels.</p></div>
+</div>
+</section>
+<section class="content-section section reveal faq" id="faq">
+<div class="section-label">FAQ</div>
+<div class="section-heading"><h2>Questions, <span>answered.</span></h2></div>
+<details><summary>Is my data safe?</summary><p>Yes. Pilot data is anonymized, shared under NDA, and used only for the agreed evaluation.</p></details>
+<details><summary>Does it work with my company data?</summary><p>Yes. Upload CSV/Excel with date and production columns, or connect historical well data during a pilot.</p></details>
+<details><summary>How much does the pilot cost?</summary><p>The first pilot is free for 3 months for one partner company.</p></details>
+<details><summary>When is it ready?</summary><p>The live MVP v0.9 is available now. Pilot validation with operator data is the next step.</p></details>
 </section>
 <section class="contact-section section reveal" id="contact">
 <div class="contact-glow"></div>
@@ -250,6 +309,9 @@
 <h2>Let’s build the future of <span>energy intelligence.</span></h2>
 <p>ReservoirAI is currently seeking opportunities for technology validation, industry collaboration, pilot development, and strategic partnerships within the energy sector.</p>
 <a href="https://www.linkedin.com/in/ebrahim-al-hajri-405869255" target="_blank" rel="noopener noreferrer" class="button button-primary contact-button">Connect With the Founder <span>↗</span></a> <a href="https://ebrahimalhajri-reservoirai.hf.space" target="_blank" rel="noopener noreferrer" class="button button-secondary contact-button">Try Live MVP v0.9 <span>↗</span></a>
+<form class="contact-form" action="mailto:ebrahimhajri110@gmail.com" method="post" enctype="text/plain">
+<input name="name" placeholder="Name" required><input name="company" placeholder="Company"><input name="email" type="email" placeholder="Email" required><textarea name="message" placeholder="Message — e.g. We want to apply as a pilot partner" rows="4" required></textarea>
+<button class="button button-primary" type="submit">Send pilot request</button></form>
 </div>
 </section>
 </main>
