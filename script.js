@@ -30,12 +30,12 @@
       function show(t,ok){ if(status){ status.textContent=t; status.className='form-status '+(ok?'ok':'err'); } }
       if(!name||!message||email.indexOf('@')<0){ show('Please fill name, a valid email, and message.',false); return; }
       btn.disabled=true; btn.textContent='Sending…';
-      fetch('https://formsubmit.co/ajax/ebrahimhajri110@gmail.com',{
+      fetch('https://formsubmit.co/ajax/ebrahimalhajri441@gmail.com',{
         method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
         body:JSON.stringify({name:name,company:company,email:email,message:message,_subject:'ReservoirAI pilot request from '+name})
       }).then(function(r){ if(!r.ok) throw new Error('failed'); return r.json(); })
       .then(function(){ show('Thank you — your pilot request was sent. We reply within a few business days.',true); form.reset(); })
-      .catch(function(){ show('Sending failed. Please email ebrahimhajri110@gmail.com directly.',false); })
+      .catch(function(){ show('Sending failed. Please email ebrahimalhajri441@gmail.com directly.',false); })
       .finally(function(){ btn.disabled=false; btn.textContent='Send pilot request'; });
     });
   }
